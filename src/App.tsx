@@ -1,10 +1,12 @@
-import {Header} from "./layouts/header/header"
+import {AuthHeader} from "./layouts/AuthHeader/AuthHeader"
+import Router from "./router"
 
 function App() {
 
   return (
     <>
-      <Header></Header>
+      <AuthHeader/>
+      <Router/>
     </>
   )
 }
